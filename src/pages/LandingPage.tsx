@@ -10,8 +10,8 @@ export default function LandingPage() {
         OfficePulse AI
       </h1>
       <p className="mt-5 text-lg leading-8 text-slate-600">
-        A lightweight MVP for detecting workplace friction, blockers,
-        communication gaps, onboarding risks, and focus issues without turning
+        A privacy-first platform for detecting workplace friction, blockers,
+        communication gaps, onboarding risks, and focus issues — without turning
         employee feedback into surveillance.
       </p>
       <div className="mt-8 flex flex-col gap-3 sm:flex-row">
